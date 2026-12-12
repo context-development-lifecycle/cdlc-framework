@@ -36,7 +36,17 @@ Each has its own thread in [Discussions](../../discussions). The background is i
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to take part |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
-## How to take part
+## Contribute to the framework
+
+CDLC is developed in the open, and anyone can take part:
+
+- **Explore the framework.** Start with the [manifesto](MANIFESTO.md), then the [framework documents](framework/).
+- **Participate in open discussions** in [Discussions](../../discussions).
+- **Identify gaps and challenge assumptions,** beginning with the three open questions above.
+- **Propose improvements** through [Issues](../../issues).
+- **Contribute to the development of CDLC** with a [pull request](../../pulls).
+
+The [contribution guide](CONTRIBUTING.md) explains how.
 
 | Where | For |
 |---|---|
@@ -51,10 +61,14 @@ Disagreement is welcome. Existing frameworks and practices should be acknowledge
 
 [ContextDevelopmentLifecycle.org](https://contextdevelopmentlifecycle.org) explains the framework for a general audience: its concepts, examples and adoption. This repository is the canonical source. Where the two differ, this repository is authoritative, and each page on the website names the document and version it is drawn from.
 
-## Support and neutrality
+## Governance
 
-CDLC is a community proposal supported by [rkito Technologies Inc.](https://rkito.com) The framework itself is vendor-neutral: no single vendor is the authority on it, and it does not depend on any product. See [GOVERNANCE.md](GOVERNANCE.md).
+CDLC is a proposal draft, not a finalized or ratified standard. It is developed under a provisional, open stewardship model: an initial group of maintainers oversees the repository, anyone can participate, and material decisions are documented with their rationale. A broader governance body is expected to emerge through community participation; none exists yet. See [GOVERNANCE.md](GOVERNANCE.md).
+
+## Relationship with rkito
+
+CDLC was initiated with support from [rkito Technologies Inc.](https://rkito.com) rkito supports the discipline and implements it through vertically integrated infrastructure. CDLC itself is vendor-neutral and remains open to independent participation, interpretation and implementation: it does not depend on any product, and no single vendor is the authority on it.
 
 ## Licence
 
-The manifesto and framework documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Any future reference implementation will be published separately under a software licence.
+The written framework content, here and on ContextDevelopmentLifecycle.org, is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Any future reference implementation will be published separately under a software licence.
