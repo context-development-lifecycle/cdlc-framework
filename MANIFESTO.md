@@ -1,9 +1,9 @@
 # Engineering the Context Behind Software
 ## The Context Development Lifecycle Manifesto
 
-**Version:** 0.1.0
-**Status:** Proposal Draft — Open for Discussion and Collaboration
-**Last updated:** December 2026
+**Version:** 0.1.0  
+**Status:** Proposal Draft — Open for Discussion and Collaboration  
+**Last updated:** December 2026  
 **Project:** Context Development Lifecycle (CDLC)
 
 ---
