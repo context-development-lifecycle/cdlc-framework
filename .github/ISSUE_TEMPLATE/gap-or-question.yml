@@ -1,0 +1,23 @@
+name: Gap or open question
+description: Something the proposal does not address, gets wrong, or leaves unclear.
+labels: ["gap"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The document and section, e.g. MANIFESTO.md section 2.2.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: The gap
+      description: What is missing, inconsistent or unclear, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: prior-art
+    attributes:
+      label: Existing practice
+      description: Frameworks, standards or research that already address this, if any.
