@@ -1,7 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 600" width="1060" height="600" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="t">CDLC and SDLC</title>
-<desc id="d">SDLC activities provide inputs to CDLC: requirements, decisions, discoveries, findings, incidents and drift. CDLC provides outputs back to the SDLC: approved intent, constraints, impact assessments, conformance expectations and evidence.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
-<rect width="960" height="420" fill="#ffffff"/>
-<text x="480" y="40" font-size="20" font-weight="700" fill="#000000" text-anchor="middle">CDLC and SDLC: a two-way relationship</text><rect x="60" y="70" width="280" height="300" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="200" y="100" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">SDLC</text><text x="200" y="134" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Planning</text><text x="200" y="166" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Requirements</text><text x="200" y="198" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Architecture and design</text><text x="200" y="230" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Development</text><text x="200" y="262" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Testing</text><text x="200" y="294" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Deployment</text><text x="200" y="326" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Operations and maintenance</text><rect x="620" y="70" width="280" height="300" fill="#ffffff" stroke="#000000" stroke-width="3"/><text x="760" y="100" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">CDLC</text><text x="760" y="140" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Change Intentions</text><text x="760" y="180" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Steering ledger</text><text x="760" y="220" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Architecture ledger</text><text x="760" y="260" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Code ledger</text><text x="760" y="300" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">Inference layer</text><line x1="345" y1="160" x2="612" y2="160" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/><text x="480" y="140" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Inputs to CDLC</text><text x="480" y="184" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">Requirements, decisions, discoveries,</text><text x="480" y="200.2" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">findings, incidents and drift</text><line x1="612" y1="280" x2="345" y2="280" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/><text x="480" y="260" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Outputs from CDLC</text><text x="480" y="304" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">Approved intent, constraints, impact,</text><text x="480" y="320.2" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">conformance expectations and evidence</text><text x="480" y="400" font-size="12" font-weight="400" fill="#6b6b6b" text-anchor="middle">The SDLC should not have to reconstruct organizational intent independently at every stage.</text>
+<desc id="d">The SDLC stages, planning, requirements, architecture and design, development, testing, deployment, and operations and maintenance, run as an iterative cycle. Below them sits CDLC. Planning, requirements, design and development propose changes to context, which become Change Intentions. Testing, deployment and operations contribute evidence, recorded in the Code ledger by audits. CDLC returns governed context to design, development, testing and deployment: constraints and impact, approved intent, conformance rules and release checks. Inside CDLC, Change Intentions are evaluated against the baseline and approved by an accountable person, recorded in the Context Ledger Repositories, and interpreted by the inference layer. Drift and new needs start a new Change Intention.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker>
+</defs>
+<rect width="1060" height="600" fill="#ffffff"/>
+<text x="530" y="34" font-size="20" font-weight="700" fill="#000000" text-anchor="middle">CDLC and SDLC: where context comes from and where it goes</text>
+<path d="M965,114 V82 H95 V112" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="530" y="74" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">SDLC · iterate: each cycle plans the next change</text>
+<line x1="119" y1="140" x2="214" y2="140" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="264" y1="140" x2="359" y2="140" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="409" y1="140" x2="504" y2="140" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="554" y1="140" x2="649" y2="140" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="699" y1="140" x2="794" y2="140" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="844" y1="140" x2="939" y2="140" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="95" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="95" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">01</text>
+<text x="95" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Planning</text>
+<circle cx="240" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="240" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">02</text>
+<text x="240" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Requirements</text>
+<circle cx="385" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="385" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">03</text>
+<text x="385" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Architecture</text>
+<text x="385" y="200" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">and design</text>
+<circle cx="530" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="530" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">04</text>
+<text x="530" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Development</text>
+<circle cx="675" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="675" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">05</text>
+<text x="675" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Testing</text>
+<circle cx="820" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="820" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">06</text>
+<text x="820" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Deployment</text>
+<circle cx="965" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="965" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">07</text>
+<text x="965" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Operations</text>
+<text x="965" y="200" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">and maintenance</text>
+<line x1="95" y1="262" x2="95" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="95" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ business objectives</text>
+<line x1="240" y1="262" x2="240" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ new needs</text>
+<line x1="369" y1="262" x2="369" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="385" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ design decisions</text>
+<line x1="401" y1="334" x2="401" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="385" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ constraints, impact</text>
+<line x1="514" y1="262" x2="514" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="530" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ discoveries</text>
+<line x1="546" y1="334" x2="546" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="530" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ approved intent</text>
+<line x1="659" y1="262" x2="659" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="675" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ test findings</text>
+<line x1="691" y1="334" x2="691" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="675" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ conformance rules</text>
+<line x1="804" y1="262" x2="804" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="820" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ release evidence</text>
+<line x1="836" y1="334" x2="836" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="820" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ release checks</text>
+<line x1="965" y1="262" x2="965" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="965" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ incidents, drift</text>
+<rect x="30" y="336" width="1000" height="140" rx="10" fill="#000000"/>
+<text x="48" y="360" font-size="12" font-weight="700" fill="#ffffff" text-anchor="start">CDLC</text>
+<text x="205" y="386" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Change Intentions</text>
+<text x="205" y="412" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">proposed against the baseline,</text>
+<text x="205" y="430" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">evaluated, then approved or</text>
+<text x="205" y="448" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">rejected by an accountable person</text>
+<line x1="366" y1="382" x2="394" y2="382" stroke="#ffffff" stroke-width="1.5" marker-end="url(#aw)"/>
+<text x="542.5" y="386" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Context Ledger Repositories</text>
+<text x="542.5" y="412" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">Steering · Architecture · Code</text>
+<text x="542.5" y="430" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">governed, versioned records;</text>
+<text x="542.5" y="448" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">the Code ledger is written by audits</text>
+<line x1="691" y1="382" x2="719" y2="382" stroke="#ffffff" stroke-width="1.5" marker-end="url(#aw)"/>
+<text x="867.5" y="386" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Inference layer</text>
+<text x="867.5" y="412" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">discovery, impact, conformance</text>
+<text x="867.5" y="430" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">and drift detection; serves</text>
+<text x="867.5" y="448" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">people, agents and pipelines</text>
+<text x="380" y="370" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">approved</text>
+<text x="705" y="370" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">interpreted</text>
+<path d="M867.5,478 V502 H205 V482" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="530" y="520" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">drift and new needs start a new Change Intention; nothing changes governed context any other way</text>
+<line x1="60" y1="560" x2="96" y2="560" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="104" y="564" font-size="12" font-weight="400" fill="#000000" text-anchor="start">proposed change</text>
+<line x1="250" y1="560" x2="286" y2="560" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="294" y="564" font-size="12" font-weight="400" fill="#000000" text-anchor="start">evidence of the realized state</text>
+<line x1="520" y1="560" x2="556" y2="560" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="564" y="564" font-size="12" font-weight="400" fill="#000000" text-anchor="start">governed context consumed</text>
+<text x="530" y="588" font-size="12" font-weight="400" fill="#6b6b6b" text-anchor="middle">Main flows only: any SDLC activity may contribute context or consume it. CDLC replaces no stage.</text>
 </svg>
