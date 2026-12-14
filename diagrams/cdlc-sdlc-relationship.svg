@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 650" width="1060" height="650" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 670" width="1060" height="670" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="t">CDLC and SDLC</title>
-<desc id="d">The SDLC stages, planning, requirements, architecture and design, development, testing, deployment, and operations and maintenance, run as an iterative cycle. Below them sits CDLC. Planning, requirements, design and development propose changes to context, which become Change Intentions. Testing, deployment and operations contribute evidence, recorded in the Code ledger by audits. CDLC returns governed context to design, development, testing and deployment: constraints and impact, approved intent, conformance rules and release checks. CDLC has its own stages: identify, classify, propose, evaluate, approve, record, maintain and disseminate. Propose, evaluate and approve are carried by a Change Intention, with approval by an accountable person; record and maintain by the Context Ledger Repositories; dissemination by the inference layer, which interprets governed context for people, agents and pipelines. The CDLC is continuous: drift and new needs start the next Change Intention.</desc>
+<desc id="d">The SDLC stages, planning and discovery, requirements, architecture and design, development, testing and verification, release and deployment, and operations and maintenance, run as an iterative cycle. Below them sits CDLC. Planning, requirements, design and development propose changes to context. Testing, release and operations contribute evidence of the realized state. CDLC returns governed context: approved intent to planning, rationale to requirements, baselines and constraints to design, context for the task to development, risk and compliance context to testing, and drift findings to operations. CDLC has eight stages: identify and scope; originate and acquire; classify and structure; evaluate and reconcile; approve and establish authority; record and maintain; interpret and disseminate; observe, assure and improve. A Change Intention carries a proposed change from evaluation to approval by an accountable person; Context Ledger Repositories record and maintain governed context; the inference layer interprets and disseminates it. Assurance findings become new lifecycle inputs.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker>
 <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker>
 <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker>
 </defs>
-<rect width="1060" height="650" fill="#ffffff"/>
+<rect width="1060" height="670" fill="#ffffff"/>
 <text x="530" y="34" font-size="20" font-weight="700" fill="#000000" text-anchor="middle">CDLC and SDLC: where context comes from and where it goes</text>
 <path d="M965,114 V82 H95 V112" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
 <text x="530" y="74" font-size="12" font-weight="400" fill="#333333" text-anchor="middle">SDLC · iterate: each cycle plans the next change</text>
@@ -19,6 +19,7 @@
 <circle cx="95" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
 <text x="95" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">01</text>
 <text x="95" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Planning</text>
+<text x="95" y="200" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">and discovery</text>
 <circle cx="240" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
 <text x="240" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">02</text>
 <text x="240" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Requirements</text>
@@ -32,36 +33,42 @@
 <circle cx="675" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
 <text x="675" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">05</text>
 <text x="675" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Testing</text>
+<text x="675" y="200" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">and verification</text>
 <circle cx="820" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
 <text x="820" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">06</text>
-<text x="820" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Deployment</text>
+<text x="820" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Release</text>
+<text x="820" y="200" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">and deployment</text>
 <circle cx="965" cy="140" r="22" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
 <text x="965" y="144" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">07</text>
 <text x="965" y="184" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">Operations</text>
 <text x="965" y="200" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">and maintenance</text>
-<line x1="95" y1="262" x2="95" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="79" y1="262" x2="79" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
 <text x="95" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ business objectives</text>
-<line x1="240" y1="262" x2="240" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="240" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ new needs</text>
+<line x1="111" y1="334" x2="111" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="95" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ approved intent</text>
+<line x1="224" y1="262" x2="224" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ business rules</text>
+<line x1="256" y1="334" x2="256" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="240" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ rationale</text>
 <line x1="369" y1="262" x2="369" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
 <text x="385" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ design decisions</text>
 <line x1="401" y1="334" x2="401" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
-<text x="385" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ constraints, impact</text>
+<text x="385" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ baselines, constraints</text>
 <line x1="514" y1="262" x2="514" y2="332" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
 <text x="530" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ discoveries</text>
 <line x1="546" y1="334" x2="546" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
-<text x="530" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ approved intent</text>
+<text x="530" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ context for the task</text>
 <line x1="659" y1="262" x2="659" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
-<text x="675" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ test findings</text>
+<text x="675" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ quality findings</text>
 <line x1="691" y1="334" x2="691" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
-<text x="675" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ conformance rules</text>
-<line x1="804" y1="262" x2="804" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="675" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ risk, compliance</text>
+<line x1="820" y1="262" x2="820" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
 <text x="820" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ release evidence</text>
-<line x1="836" y1="334" x2="836" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
-<text x="820" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ release checks</text>
-<line x1="965" y1="262" x2="965" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<line x1="949" y1="262" x2="949" y2="332" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
 <text x="965" y="236" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">↓ incidents, drift</text>
-<rect x="30" y="336" width="1000" height="244" rx="10" fill="#000000"/>
+<line x1="981" y1="334" x2="981" y2="264" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="965" y="252" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">↑ drift findings</text>
+<rect x="30" y="336" width="1000" height="264" rx="10" fill="#000000"/>
 <text x="48" y="362" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">CDLC · its stages</text>
 <line x1="117" y1="402" x2="195.28571428571428" y2="402" stroke="#ffffff" stroke-width="1.5" marker-end="url(#aw)"/>
 <line x1="241.28571428571428" y1="402" x2="319.57142857142856" y2="402" stroke="#ffffff" stroke-width="1.5" marker-end="url(#aw)"/>
@@ -72,49 +79,58 @@
 <line x1="862.7142857142858" y1="402" x2="941" y2="402" stroke="#ffffff" stroke-width="1.5" marker-end="url(#aw)"/>
 <circle cx="95" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="95" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">01</text>
-<text x="95" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Identify</text>
-<text x="95" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">people and agents</text>
+<text x="95" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Identify</text>
+<text x="95" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and scope</text>
+<text x="95" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">why it matters</text>
 <circle cx="219.28571428571428" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="219.28571428571428" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">02</text>
-<text x="219.28571428571428" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Classify</text>
-<text x="219.28571428571428" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">domain and dimension</text>
+<text x="219.28571428571428" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Originate</text>
+<text x="219.28571428571428" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and acquire</text>
+<text x="219.28571428571428" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">people and agents</text>
 <circle cx="343.57142857142856" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="343.57142857142856" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">03</text>
-<text x="343.57142857142856" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Propose</text>
-<text x="343.57142857142856" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">a Change Intention</text>
+<text x="343.57142857142856" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Classify</text>
+<text x="343.57142857142856" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and structure</text>
+<text x="343.57142857142856" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">domain, authority</text>
 <circle cx="467.8571428571429" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="467.8571428571429" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">04</text>
-<text x="467.8571428571429" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Evaluate</text>
-<text x="467.8571428571429" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">against the baseline</text>
+<text x="467.8571428571429" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Evaluate</text>
+<text x="467.8571428571429" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and reconcile</text>
+<text x="467.8571428571429" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">against the baseline</text>
 <circle cx="592.1428571428571" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="592.1428571428571" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">05</text>
-<text x="592.1428571428571" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Approve</text>
-<text x="592.1428571428571" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">accountable human</text>
+<text x="592.1428571428571" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Approve and</text>
+<text x="592.1428571428571" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">establish authority</text>
+<text x="592.1428571428571" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">accountable person</text>
 <circle cx="716.4285714285714" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="716.4285714285714" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">06</text>
-<text x="716.4285714285714" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Record</text>
-<text x="716.4285714285714" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">in the CLRs</text>
+<text x="716.4285714285714" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Record</text>
+<text x="716.4285714285714" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and maintain</text>
+<text x="716.4285714285714" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">versioned, traceable</text>
 <circle cx="840.7142857142858" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="840.7142857142858" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">07</text>
-<text x="840.7142857142858" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Maintain</text>
-<text x="840.7142857142858" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">versioned, audited</text>
+<text x="840.7142857142858" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Interpret</text>
+<text x="840.7142857142858" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and disseminate</text>
+<text x="840.7142857142858" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">to people and agents</text>
 <circle cx="965" cy="402" r="20" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
 <text x="965" y="406" font-size="12" font-weight="400" fill="#000000" text-anchor="middle">08</text>
-<text x="965" y="446" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Disseminate</text>
-<text x="965" y="464" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">interpreted, consumed</text>
-<path d="M291.57142857142856,479 V484 H644.1428571428571 V479" fill="none" stroke="#ffffff" stroke-width="1"/>
-<text x="467.85714285714283" y="500" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Change Intention</text>
-<path d="M664.4285714285714,479 V484 H892.7142857142858 V479" fill="none" stroke="#ffffff" stroke-width="1"/>
-<text x="778.5714285714287" y="500" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Context Ledger Repositories</text>
-<path d="M913,479 V484 H1017 V479" fill="none" stroke="#ffffff" stroke-width="1"/>
-<text x="965" y="500" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Inference layer</text>
-<path d="M965,510 V526 H40 V402 H72" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aw)"/>
-<text x="530" y="544" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">continuous: drift and new needs start the next Change Intention; nothing changes governed context any other way</text>
-<line x1="60" y1="610" x2="96" y2="610" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="104" y="614" font-size="12" font-weight="400" fill="#000000" text-anchor="start">proposed change</text>
-<line x1="250" y1="610" x2="286" y2="610" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
-<text x="294" y="614" font-size="12" font-weight="400" fill="#000000" text-anchor="start">evidence of the realized state</text>
-<line x1="520" y1="610" x2="556" y2="610" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
-<text x="564" y="614" font-size="12" font-weight="400" fill="#000000" text-anchor="start">governed context consumed</text>
-<text x="530" y="638" font-size="12" font-weight="400" fill="#6b6b6b" text-anchor="middle">Main flows only: any SDLC activity may contribute context or consume it. CDLC replaces no stage.</text>
+<text x="965" y="444" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Observe, assure</text>
+<text x="965" y="460" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">and improve</text>
+<text x="965" y="482" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle">drift and quality</text>
+<path d="M411.8571428571429,497 V502 H648.1428571428571 V497" fill="none" stroke="#ffffff" stroke-width="1"/>
+<text x="530" y="518" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Change Intention</text>
+<path d="M660.4285714285714,497 V502 H772.4285714285714 V497" fill="none" stroke="#ffffff" stroke-width="1"/>
+<text x="716.4285714285714" y="518" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Context Ledger</text>
+<text x="716.4285714285714" y="532" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Repositories</text>
+<path d="M784.7142857142858,497 V502 H896.7142857142858 V497" fill="none" stroke="#ffffff" stroke-width="1"/>
+<text x="840.7142857142858" y="518" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Inference layer</text>
+<path d="M965,510 V554 H40 V402 H72" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aw)"/>
+<text x="530" y="572" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">continuous: assurance findings become new inputs; governed context changes only through an approved Change Intention</text>
+<line x1="60" y1="630" x2="96" y2="630" stroke="#000000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="104" y="634" font-size="12" font-weight="400" fill="#000000" text-anchor="start">proposed change</text>
+<line x1="250" y1="630" x2="286" y2="630" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="294" y="634" font-size="12" font-weight="400" fill="#000000" text-anchor="start">evidence of the realized state</text>
+<line x1="520" y1="630" x2="556" y2="630" stroke="#000000" stroke-width="3" marker-end="url(#ab)"/>
+<text x="564" y="634" font-size="12" font-weight="400" fill="#000000" text-anchor="start">governed context consumed</text>
+<text x="530" y="658" font-size="12" font-weight="400" fill="#6b6b6b" text-anchor="middle">Main flows only: any SDLC activity may contribute context or consume it. CDLC replaces no stage.</text>
 </svg>

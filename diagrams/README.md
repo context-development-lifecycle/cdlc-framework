@@ -24,7 +24,7 @@ Develop these as accessible, editable diagrams and maintain them alongside the f
 | 1 | Information scope and classification | — | Not yet drawn |
 | 2 | Organizational context classification | [context-domains.svg](context-domains.svg) | Partial: shows the four subject domains and cross-cutting concerns only |
 | 3 | CDLC lifecycle | — | Not yet drawn |
-| 4 | CDLC–SDLC interaction | [cdlc-sdlc-relationship.svg](cdlc-sdlc-relationship.svg) | Being redrawn ([pull request #4](https://github.com/context-development-lifecycle/cdlc-framework/pull/4)) |
+| 4 | CDLC–SDLC interaction | [cdlc-sdlc-relationship.svg](cdlc-sdlc-relationship.svg) | Drawn: the SDLC stages and flows of sections 5.2 and 5.3, and the eight CDLC stages of section 3.2 |
 | 5 | CDLC in Agile delivery | — | Not yet drawn |
 | 6 | Three-ledger architecture | — | Not yet drawn |
 | 7 | Context information infrastructure | — | Not yet drawn |
