@@ -12,7 +12,7 @@ One record per concept that CDLC borrows, adapts or intentionally aligns with an
 |---|---|
 | Source | Zachman Framework for Enterprise Architecture — John A. Zachman, Zachman International |
 | Source location | The six interrogatives: What, How, Where, Who, When and Why. Edition or version: *to be established*. References 1 and 2 in [references.md](references.md) |
-| Relationship type | Partial concept reuse (section 4.3). Whether this is recorded as *Adopted* or *Adapted*: *to be established* |
+| Relationship type | **Adapted** (a partial concept reuse, section 4.3). CDLC narrows the interrogatives to one classification axis for context records, with its own definitions of how each applies; see *Semantic treatment* |
 | CDLC application | Descriptive perspectives: the second classification axis ([problem-domain.md, section 2.2](../framework/problem-domain.md#descriptive-perspectives)) |
 | Semantic treatment | Used as one classification axis for context records, with CDLC-specific definitions of how each interrogative applies. CDLC does not adopt or reproduce the framework's full matrix, audience perspectives or classification structure |
 | Interoperability mapping | Crosswalk from CDLC context domains and record types to the interrogatives, where useful: *to be established* (section 4.2: "detailed crosswalk remains open") |
