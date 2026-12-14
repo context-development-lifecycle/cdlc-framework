@@ -21,7 +21,7 @@ Use formal, direct language. Avoid promotional slogans and generic appeals to in
 
 ### Hero
 
-**Eyebrow:** Context Development Lifecycle · Version 0.2.3 · Proposal Draft
+**Eyebrow:** Context Development Lifecycle · Version 0.2.5 · Proposal Draft
 
 **Headline:** Organizational context is an enterprise asset. It requires an enterprise discipline.
 
