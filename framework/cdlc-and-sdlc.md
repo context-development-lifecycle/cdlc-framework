@@ -39,8 +39,10 @@ These inputs do not automatically become approved context. They are evaluated ac
 
 ```text
                  CONTEXT DEVELOPMENT LIFECYCLE
-        Originate → Structure → Evaluate → Govern
-             → Record → Interpret → Disseminate
+     Identify and scope → Originate and acquire
+       → Classify and structure → Evaluate and reconcile
+       → Approve and establish authority → Record and maintain
+       → Interpret and disseminate → Observe, assure and improve
                     ↑                 ↓
                     │                 │
        Discoveries, evidence     Approved context,
@@ -48,8 +50,10 @@ These inputs do not automatically become approved context. They are evaluated ac
                     │            dependencies and guidance
                     │                 ↓
                  SOFTWARE DEVELOPMENT LIFECYCLE
-       Plan → Specify → Design → Build → Verify
-                    → Release → Operate
+     Planning and discovery → Requirements
+       → Architecture and design → Development
+       → Testing and verification → Release and deployment
+       → Operations and maintenance
                     ↑                 │
                     └─────────────────┘
                   Operational and delivery feedback
