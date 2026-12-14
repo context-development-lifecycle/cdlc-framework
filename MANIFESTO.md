@@ -6,6 +6,8 @@
 **Last updated:** December 2026  
 **Project:** Context Development Lifecycle (CDLC)
 
+> This is the founding manifesto, v0.1.0, kept as published. The framework has since been developed further: where the [framework documents](framework/) (proposal v0.2.5) differ from it, including the definition of CDLC, they take precedence. See [CHANGELOG.md](CHANGELOG.md).
+
 ---
 
 ## 1. The changing nature of software development

@@ -2,72 +2,75 @@
 
 A community-developed proposal for governing organizational context and intent in agent-enabled systems.
 
-**Status:** Proposal v0.1.0 · Open for discussion and collaboration
+**Status:** Proposal draft v0.2.5 · Open for industry, academic and practitioner review
 
-> CDLC is an open proposal under development. Its concepts, terminology, classifications and implementation models are subject to discussion and revision. Contributions from the enterprise architecture, software engineering and AI communities are welcome.
+> CDLC is an open proposal under development, not a finalized or ratified standard. Its concepts, terminology, classifications and implementation models are subject to discussion and revision. Contributions from the enterprise architecture, software engineering, data management, governance and AI communities are welcome.
 
 ## What CDLC is
 
-> The Context Development Lifecycle (CDLC) is the discipline through which an organization governs the origination, evolution, recording and dissemination of its organizational context and intent. It establishes how context expressed by people and agents is identified, classified, proposed, evaluated, approved, recorded and maintained as an authoritative, machine-readable body of organizational knowledge. It enables that governed context to be interpreted and consumed by people, systems and autonomous agents across the enterprise.
->
-> Changes to governed context are managed through Change Intentions, with approval of organizational intent remaining an accountable human decision. Context is maintained in governed, versioned Context Ledger Repositories (CLRs), with an inference layer enabling its discovery, interpretation, impact assessment and dissemination.
+> The **Context Development Lifecycle (CDLC)** is an emerging organizational discipline, supported by a proposed context information infrastructure, for developing, governing and maintaining organizational context throughout its lifecycle. Organizational context describes the enterprise and its intent; it is not a repository for enterprise operational records.
 
-Start with the [manifesto](MANIFESTO.md).
+The **discipline** establishes the principles, practices, lifecycle activities, governance and accountability through which context is originated, acquired, structured, evaluated, approved, recorded, maintained, interpreted, disseminated and improved. The **context information infrastructure** is the proposed logical architecture and set of capabilities that support these practices. It defines logical responsibilities and capabilities, not a mandatory product, database, protocol, deployment topology or technology stack.
 
-## Open questions for v0.1.0
+The full definition is in [framework/lifecycle.md](framework/lifecycle.md). Terms are defined in the [glossary](GLOSSARY.md).
 
-The proposal is published with three questions deliberately left open. They are where contributions matter most.
+## Reading order
 
-1. **Context ontology.** Are Business, Data, Application and Technology the right top-level domains? Are additional or different classifications needed?
-2. **Intent model.** Are Does, Should, Can and Wants sufficient to describe the different states and expressions of organizational context?
-3. **Lifecycle architecture.** Are Change Intentions, separate Context Ledger Repositories and an inference layer the right mechanisms for governing and delivering context across the SDLC?
-
-Each has its own thread in [Discussions](../../discussions). The background is in [discussions/open-questions.md](discussions/open-questions.md).
+1. [The problem domain](framework/problem-domain.md): organizational context as an enterprise asset, its boundary with operational data, and how it is classified.
+2. [Definition and lifecycle](framework/lifecycle.md): the eight lifecycle stages, with their inputs and outputs.
+3. [Change Intention](framework/change-intention.md): how governed context changes.
+4. [Enterprise architecture and related disciplines](framework/related-disciplines.md): TOGAF, Zachman, AWS Well-Architected, ITIL, COBIT, DAMA-DMBOK, ISO standards, ADLC.
+5. [CDLC and SDLC](framework/cdlc-and-sdlc.md) and [CDLC and Agile delivery](framework/agile-delivery.md).
+6. [Solution architecture](framework/solution-architecture.md): capability domains and the three-plane logical architecture.
+7. [Context Ledger Repositories and the three ledgers](framework/three-ledgers.md).
+8. [Inference, context services and MCP](framework/inference-layer.md).
+9. [Capability maturity model](framework/maturity-model.md) and [solution landscape](framework/solution-landscape.md).
 
 ## What is in this repository
 
 | Path | Contents |
 |---|---|
-| [MANIFESTO.md](MANIFESTO.md) | The CDLC manifesto, v0.1.0 |
-| [framework/](framework/) | One document per part of the framework, developed in detail from the manifesto |
-| [discussions/](discussions/) | Open questions and the record of design decisions |
-| [diagrams/](diagrams/) | Diagrams used by the framework documents |
-| [GOVERNANCE.md](GOVERNANCE.md) | How decisions are made and how versions are numbered |
+| [framework/](framework/) | The framework, one document per part (proposal v0.2.5) |
+| [GLOSSARY.md](GLOSSARY.md) | Defined terms |
+| [lineage/](lineage/) | Concept lineage rules, the lineage register and references: where CDLC reuses, adapts or maps to established frameworks |
+| [discussions/](discussions/) | Open questions, proposals requiring validation, and the record of design decisions |
+| [community/](community/) | Who should participate, forms of participation, working groups and community channels |
+| [diagrams/](diagrams/) | Diagrams used by the framework, and those still to be drawn |
+| [website/](website/) | Editorial direction and structure for ContextDevelopmentLifecycle.org |
+| [MANIFESTO.md](MANIFESTO.md) | The founding manifesto, v0.1.0 |
+| [GOVERNANCE.md](GOVERNANCE.md) | Stewardship, decision principles, vendor neutrality and version status |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to take part |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
+## Open questions
+
+The framework is deliberately incomplete. The questions are grouped under organizational context, lifecycle and governance, context information infrastructure, ledgers and interoperability, inference and agents, SDLC and Agile, and maturity and adoption. See [discussions/open-questions.md](discussions/open-questions.md), which also lists every proposal that requires community validation.
+
 ## Contribute to the framework
 
-CDLC is developed in the open, and anyone can take part:
+CDLC is at proposal stage, and participation is open to practitioners, researchers, vendors, professional communities and open-source projects:
 
-- **Explore the framework.** Start with the [manifesto](MANIFESTO.md), then the [framework documents](framework/).
-- **Participate in open discussions** in [Discussions](../../discussions).
-- **Identify gaps and challenge assumptions,** beginning with the three open questions above.
-- **Propose improvements** through [Issues](../../issues).
-- **Contribute to the development of CDLC** with a [pull request](../../pulls).
+- **Review the proposal.** Identify unclear definitions, missing concepts, unsupported assumptions or conflicting terminology.
+- **Bring an organizational example** of how context is created, recorded, approved and maintained today.
+- **Contribute research:** relevant work, models, evidence and evaluation methods.
+- **Map an implementation:** how a product or open-source project supports one or more CDLC capabilities.
+- **Propose a change** with an [issue](../../issues) or a [pull request](../../pulls), with rationale and supporting evidence.
 
-The [contribution guide](CONTRIBUTING.md) explains how.
+Discuss concepts in [Discussions](../../discussions). See [community/participation.md](community/participation.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
-| Where | For |
-|---|---|
-| [Discussions](../../discussions) | Debating concepts, asking questions, exchanging ideas |
-| [Issues](../../issues) | Identifying gaps, proposing changes, tracking open questions |
-| [Pull requests](../../pulls) | Submitting improvements to the manifesto and the framework |
-| [Releases](../../releases) | Versioned milestones of the proposal |
-
-Disagreement is welcome. Existing frameworks and practices should be acknowledged, examined and built upon, and new concepts introduced only where they address a clearly articulated need. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Disagreement is welcome. Existing frameworks and practices should be acknowledged, credited and built upon, and new concepts introduced only where they address a clearly articulated need.
 
 ## Relationship to ContextDevelopmentLifecycle.org
 
-[ContextDevelopmentLifecycle.org](https://contextdevelopmentlifecycle.org) explains the framework for a general audience: its concepts, examples and adoption. This repository is the canonical source. Where the two differ, this repository is authoritative, and each page on the website names the document and version it is drawn from.
+[ContextDevelopmentLifecycle.org](https://contextdevelopmentlifecycle.org) explains the framework for a general audience. This repository is the canonical source and the record of framework changes and decisions. Where the two differ, this repository is authoritative, and each framework page on the website names the document and version it is drawn from.
 
 ## Governance
 
-CDLC is a proposal draft, not a finalized or ratified standard. It is developed under a provisional, open stewardship model: an initial group of maintainers oversees the repository, anyone can participate, and material decisions are documented with their rationale. A broader governance body is expected to emerge through community participation; none exists yet. See [GOVERNANCE.md](GOVERNANCE.md).
+CDLC is under provisional, open stewardship. The initial maintainers coordinate the repository, review contributions, maintain version history and facilitate public discussion. A broader governance body has not yet been established. See [GOVERNANCE.md](GOVERNANCE.md).
 
-## Relationship with rkito
+## Sponsorship and support
 
-CDLC was initiated with support from [rkito Technologies Inc.](https://rkito.com) rkito supports the discipline and implements it through vertically integrated infrastructure. CDLC itself is vendor-neutral and remains open to independent participation, interpretation and implementation: it does not depend on any product, and no single vendor is the authority on it.
+ContextDevelopmentLifecycle.org is an open, vendor-neutral initiative. The initiative was started with support from [rkito Technologies Inc.](https://rkito.com) Support does not make CDLC a product specification or restrict independent participation and implementation. The framework is open to independent contribution and implementation.
 
 ## Licence
 

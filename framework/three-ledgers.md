@@ -1,54 +1,51 @@
-# The three ledgers
+# Context Ledger Repositories and the three ledgers
 
-> **Proposal v0.1.0.** This document starts as section 6.1 of the [manifesto](../MANIFESTO.md), word for word. It is where this part of the framework will be developed in detail. Changes go through a pull request; see [CONTRIBUTING.md](../CONTRIBUTING.md).
+> **Proposal draft v0.2.5 — subject to change.** Section 8 of the CDLC proposal, version 0.2.5 (14 December 2026). Changes go through a pull request; see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-## 6.1 The three ledgers
+## 8.1 Context Ledger Repository
 
-The proposed CDLC model identifies three ledgers.
+A Context Ledger Repository (CLR) is a governed, versioned repository for records within a defined context ledger. It preserves records and the governance metadata needed to establish identity, ownership, authority, state, provenance, relationships, history and access.
 
-**Steering Ledger — Intent as rules**
+A CLR is not simply a document store or a database. It is a logical repository model with defined record and lifecycle semantics. It may be implemented using one or more underlying technologies.
 
-Contains the organization's steering knowledge and constraints.
+The proposed model uses three separate CLRs.
 
-Examples include:
+## 8.2 Steering Ledger
 
-- Policies and standards.
-- Principles and patterns.
-- Architecture decision records.
-- Governance rules and constraints.
-- Machine-checkable lenses.
+The Steering Ledger records organizational intent in the form of rules, policies, principles, standards, constraints, approved patterns and other steering decisions.
 
-It establishes the rules and boundaries within which organizational architecture and systems are expected to evolve.
+It answers: **What governs or constrains the organization and its systems?**
 
-**Architecture Ledger — Intent as design**
+Examples include business and technology policies; principles and standards; regulatory and control obligations; approved patterns and constraints; architecture decision rules; and machine-checkable governance lenses.
 
-Contains the living representation of the organization's architectural design.
+The Steering Ledger establishes the applicable rules against which architecture and implementation can be evaluated.
 
-It includes:
+## 8.3 Architecture Ledger
 
-- Business and product architecture.
-- Process architecture.
-- Data and information architecture.
-- Application architecture.
-- Technology architecture.
-- Relationships, dependencies and architectural decisions.
+The Architecture Ledger records the organization's approved design and the relationships between its business, information, application and technology elements.
 
-It represents how the organization intends its business and systems to be structured and operate.
+It answers: **How is the organization structured and how are its capabilities and systems intended to work together?**
 
-**Code Ledger — Evidence of realization**
+Examples include business capabilities and value streams; processes and business services; information concepts and data relationships; applications, application services and interfaces; technology components and dependencies; architecture decisions, views and baselines.
 
-Contains information about the realized implementation and its conformance to approved intent.
+The Architecture Ledger is a living representation of approved architectural context, not merely a collection of architecture diagrams.
 
-Examples include:
+## 8.4 Code Ledger
 
-- Implementation metadata.
-- Automated audit results.
-- Conformance evidence.
-- Detected architectural drift.
-- Relationships between approved architecture and implementation.
+The Code Ledger records implementation metadata and evidence about how software and systems are realized. It is not a repository for production customer records, transaction histories or other operational business data.
 
-The Code Ledger is populated through automated audits and evidence collection, not through Change Intentions.
+It answers: **What has been implemented, observed and verified?**
 
-The three ledgers are maintained in separate CLRs. They are linked through their records and relationships, but retain distinct ownership, authority, access and governance characteristics.
+Examples include repository and component metadata; implementation-to-design relationships; build, test and deployment evidence; conformance and audit results; observed deviations and drift; version and release associations. Evidence should reference relevant external operational sources where necessary rather than copy their underlying business records into the Code Ledger.
 
-Together, they provide the governed context and realization evidence required by CDLC.
+The Code Ledger is evidence-oriented. It is not a third place to author organizational intent. It is populated through implementation records and automated or human-verified evidence. A finding in the Code Ledger may trigger a review or a Change Intention, but the finding itself is not a Change Intention.
+
+## 8.5 Relationships between the ledgers
+
+The three ledgers are distinct but connected:
+
+- The Steering Ledger provides applicable intent and constraints.
+- The Architecture Ledger expresses approved design in relation to that intent.
+- The Code Ledger records evidence of implementation and observed behaviour in relation to approved design and steering context.
+
+A change in one ledger may require evaluation of related records in the others. The direction and authority of a change must be explicit; an implementation change does not automatically rewrite approved architecture or policy.
