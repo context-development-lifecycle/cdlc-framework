@@ -1,80 +1,75 @@
 # CDLC and SDLC
 
-> **Proposal v0.1.0.** This document starts as sections 5 and 8 of the [manifesto](../MANIFESTO.md), word for word. It is where this part of the framework will be developed in detail. Changes go through a pull request; see [CONTRIBUTING.md](../CONTRIBUTING.md).
+> **Proposal draft v0.2.5 — subject to change.** Section 5 of the CDLC proposal, version 0.2.5 (14 December 2026). Changes go through a pull request; see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-## 5. The relationship between CDLC and SDLC
+## 5.1 Complementary lifecycles
 
-CDLC and SDLC are complementary disciplines with a continuous, two-way relationship.
+SDLC governs the development and evolution of software. CDLC governs the organizational context that informs and is affected by organizational activity, including software development. They are distinct but connected lifecycles. Neither is simply a phase within the other.
 
 ![CDLC and SDLC: inputs and outputs](../diagrams/cdlc-sdlc-relationship.svg)
 
-The SDLC produces information and discoveries that can inform changes to organizational context. CDLC provides governed context that informs activities throughout the SDLC.
+## 5.2 SDLC-to-CDLC inputs
 
-### 5.1 Inputs to CDLC
-
-Different stages of software development contribute different forms of context.
-
-| SDLC activity | Potential CDLC inputs |
+| SDLC activity | Potential input to CDLC |
 |---|---|
-| Planning | Business objectives, strategic changes, investment priorities |
-| Requirements | New needs, stakeholder expectations, functional and non-functional requirements |
-| Architecture and design | Architectural decisions, dependencies, constraints and proposed design changes |
-| Development | Implementation discoveries, capability limitations and design discrepancies |
-| Testing | Conformance findings, quality observations and identified gaps |
-| Deployment | Release evidence, operational readiness and approved exceptions |
-| Operations and maintenance | Observed behaviour, incidents, environmental changes and architectural drift |
+| Planning and discovery | Business objectives, product intent, stakeholder needs, constraints and assumptions |
+| Requirements | New or clarified business rules, requirements, quality attributes and acceptance expectations |
+| Architecture and design | Architecture decisions, models, dependencies, patterns, risks and trade-offs |
+| Development | Technical discoveries, implementation constraints, deviations, reusable patterns and proposed design changes |
+| Testing and verification | Evidence of behaviour, unmet requirements, quality findings and control failures |
+| Release and deployment | Actual configuration, deployment topology, version and release evidence |
+| Operations and maintenance | Incidents, service performance, changes in operating conditions, technical debt and observed drift |
 
-These inputs may initiate a Change Intention, provide evidence for an existing proposal or update the organization's understanding of its realized state.
+These inputs do not automatically become approved context. They are evaluated according to their nature, provenance, relevance and authority.
 
-### 5.2 Outputs from CDLC
+## 5.3 CDLC-to-SDLC outputs
 
-CDLC provides governed context back to the SDLC.
+| CDLC output | How SDLC uses it |
+|---|---|
+| Approved business and product intent | Guides planning, prioritization and requirements |
+| Policies, standards and constraints | Defines applicable delivery and design boundaries |
+| Architecture baselines and decisions | Guides solution design and implementation |
+| Capability and dependency relationships | Supports impact analysis and change planning |
+| Requirements and contextual rationale | Helps interpret requirements and acceptance criteria |
+| Applicable security, risk and compliance context | Informs controls, design and verification |
+| Context assembled for a task or agent | Provides relevant, authorized information to engineers and automated systems |
+| Conformance and drift findings | Informs remediation, review and future planning |
 
-Its outputs include:
+## 5.4 Interaction model
 
-- Approved business and architectural intent.
-- Applicable policies, standards and constraints.
-- Authoritative requirements and decisions.
-- Relevant product, process, data, application and technology context.
-- Contextual dependencies and impact assessments.
-- Design guidance and conformance expectations.
-- Approved changes and their traceability.
-- Audit findings, conformance results and drift evidence.
+```text
+                 CONTEXT DEVELOPMENT LIFECYCLE
+        Originate → Structure → Evaluate → Govern
+             → Record → Interpret → Disseminate
+                    ↑                 ↓
+                    │                 │
+       Discoveries, evidence     Approved context,
+       and proposed changes      decisions, constraints,
+                    │            dependencies and guidance
+                    │                 ↓
+                 SOFTWARE DEVELOPMENT LIFECYCLE
+       Plan → Specify → Design → Build → Verify
+                    → Release → Operate
+                    ↑                 │
+                    └─────────────────┘
+                  Operational and delivery feedback
+```
 
-These outputs need to be consumable by the people and systems participating in software development.
+The diagram represents continuous exchange, not a mandatory sequence. A CDLC change can affect several SDLC stages. An SDLC discovery can trigger review of context at any point.
 
-An architect may use them during design. A developer may use them during implementation. An AI agent may retrieve the applicable context before proposing or executing a change. A CI/CD pipeline may use them to evaluate conformance before a release.
+## 5.5 Example: a change to payment authorization
 
-The SDLC should not have to reconstruct organizational intent independently at every stage.
+An enterprise changes its policy for payment authorization.
 
-### 5.3 Context consumption
+1. A policy owner originates a proposed change to the authorization rule.
+2. CDLC records the proposal, identifies the affected business capability, process, applications, data and controls, and evaluates the impact.
+3. The accountable authority approves the organizational intent through the defined Change Intention process.
+4. The approved context is recorded and made available to architecture and delivery teams.
+5. SDLC planning and refinement identify the required product and engineering work.
+6. Architecture and design assess affected components and interfaces.
+7. Developers and agents receive the relevant approved policy, architecture constraints and dependencies.
+8. Tests verify the implementation against the applicable requirements and approved intent.
+9. Deployment and operational evidence is associated with the relevant implementation baseline.
+10. CDLC assurance evaluates whether the observed implementation remains consistent with approved context.
 
-Context must be available in a form appropriate to its consumers.
-
-People need to understand its meaning, rationale, authority and history.
-
-AI agents need relevant, structured and machine-readable context, including its relationships, constraints and applicable authority.
-
-Engineering systems need programmatic access to the context required for automated evaluation and enforcement.
-
-The objective is not to expose every organizational record to every consumer. It is to provide the right context, with the right authority and scope, at the point where it is needed.
-
-## 8. A continuous relationship
-
-CDLC is not a one-time exercise performed before software development begins.
-
-Organizational context continues to evolve throughout the life of a system.
-
-A business decision may initiate a change to steering intent. An approved change may result in an architectural modification. An architectural change may require implementation changes. Automated audits establish evidence of realization and identify divergence.
-
-Operational observations may expose new requirements, constraints or architectural considerations, initiating further changes.
-
-This creates a continuous relationship:
-
-![The CDLC continuous relationship](../diagrams/cdlc-lifecycle.svg)
-
-**Organizational context → Governed intent → Approved changes → Architectural realization → Implementation → Conformance evidence → Evolving context**
-
-The relationship is not necessarily linear. A change may affect multiple domains, cross several stages or require only a subset of the lifecycle.
-
-What matters is that the changes, decisions and relationships remain governed and traceable.
+If implementation reveals that the approved policy is incomplete or infeasible, the discovery is returned to CDLC for evaluation. Approved intent is not silently changed through an implementation decision.
